@@ -12,7 +12,7 @@
 ---
 
 ## 📂 Projetos
-- 🛒 **Gerenciador de Estoque** — Sistema de controle de estoque desenvolvido em Java
+- 🛒 **Gerenciador de Estoque** — Sistema de controle de estoque desenvolvido em Java — [ver repositório](https://github.com/SousaDev11/EstudoJava)
 
 ---
 
