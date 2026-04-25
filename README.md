@@ -1,16 +1,24 @@
-## Hi there 👋
+## Olá! Eu sou o Ricardo Sousa 👋
 
-<!--
-**SousaDev11/SousaDev11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cursando Ciência da Computação  
+☕ Estudando Java e POO  
+🚀 Buscando minha primeira oportunidade de estágio  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+
+---
+
+## 📂 Projetos
+- 🛒 **Gerenciador de Estoque** — Sistema de controle de estoque desenvolvido em Java
+
+---
+
+## 📊 GitHub Stats
+![Ricardo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SousaDev11&show_icons=true&theme=dark)
+
+
+
+
