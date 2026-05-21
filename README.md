@@ -1,6 +1,6 @@
 ## Olá! Eu sou o Ricardo Sousa 👋
 
-🎓 Cursando Ciência da Computação  
+🎓 Cursando Engenharia De Software
 ☕ Estudando Java e POO  
 🚀 Buscando minha primeira oportunidade de estágio  
 
